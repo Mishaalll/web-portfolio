@@ -1,0 +1,116 @@
+/* 2. body fonts un krasa */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    background-color: rgb(245,245,245);
+}
+
+/* 1. header un footer cita krasa */
+header, footer {
+    background-color: #1a5fb4;
+    color: white;
+    padding: 10px;
+}
+
+/* 3. klase */
+.izcelts { background-color: #ffffcc; }
+
+h1, h2 { font-family: Georgia, serif; }
+
+/* 4. */
+h1 {
+    font-size: 36px;
+    text-align: center;
+}
+h2 { font-size: 24px; }
+p { line-height: 1.6; }
+
+/* 9. specifiskums - h1 ir visi 3, uzvar id */
+h1 { color: green; }
+.izcelts { color: blue; }
+#galvenais-virsraksts { color: darkred; }
+
+/* 8. kaskade, pedejais uzvar */
+h2 { color: purple; }
+h2 { color: darkblue; }
+
+/* 5. tikai nav saites */
+nav a {
+    color: white;
+    background-color: #333;
+    padding: 4px 8px;
+    text-decoration: none;
+}
+nav a:hover { background-color: #555; }
+
+/* 7. input */
+input[type="text"] { border: 1px solid #aaa; }
+input[type="email"] {
+    border: 2px solid blue;
+    background-color: #eeeeff;
+}
+
+section {
+    border: 2px solid #1a5fb4;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* box-sizing, bez ta butu 318px */
+article {
+    width: 280px;
+    padding: 15px;
+    border: 4px solid rgb(100,100,200);
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* display (Dev Tools): block - h1, p, section; inline - a, b, i */
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav li {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* inline ignore width/height, tapec inline-block */
+b {
+    display: inline-block;
+    width: 200px;
+    height: 40px;
+    border: 1px solid red;
+}
+
+form label { display: block; margin-top: 10px; }
+form input, form textarea {
+    display: block;
+    width: 250px;
+}
+form button { display: block; margin-top: 10px; }
+
+/* margin auto nestrada uz inline */
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+/* display:none - vieta pazud, visibility:hidden - vieta paliek */
+/* article { display: none; } */
+/* footer { visibility: hidden; } */
+
+/* 7. kopsavilkums
+block - jauna rinda, width/height strada, 100% platums
+inline - ta pati rinda, width/height nestrada, platums pec satura
+inline-block - ta pati rinda, width/height strada, platums pec satura */
